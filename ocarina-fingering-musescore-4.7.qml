@@ -51,6 +51,10 @@ MuseScore {
             }
         }
 
+        // Night by Noble AC mapping, confirmed against the user's reference chart:
+        // A-L = A4 through G#5 (lower register)
+        // M-U = A5 through F6 (higher register)
+        // The pitch index advances one semitone per character.
         var fonts = [
             new FontObject("Ocarina TwelveH Alpha", 20,
                 ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U"],
@@ -180,7 +184,7 @@ MuseScore {
             Layout.fillWidth: true
             currentIndex: 0
             model: [
-                "Ocarina TwelveH Alpha",
+                "Night by Noble AC (Ocarina TwelveH Alpha)",
                 "OcarinaT12Custom",
                 "Open 12 Hole Ocarina 1",
                 "Open 12 Hole Ocarina 2",
